@@ -1,0 +1,11 @@
+* text=auto
+*.md text
+*.py text
+*.cpp text
+*.java text
+*.txt text
+
+# Binary
+*.png binary
+*.jpg binary
+*.pdf binary
